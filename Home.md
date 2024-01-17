@@ -1,4 +1,4 @@
-# Welcome to the Twitter-Scheduler wiki!
+# Welcome to the AdSpot Marketplace wiki!
 
 ## Project Members
 
@@ -7,4 +7,4 @@
 - Matthew Sia, 300192570 
 
 ## Summary
-This repository will be used for the development of a capstone project by the project members.
+This repository will be used for the development of a AdSpot Marketplace capstone project by the project members.
