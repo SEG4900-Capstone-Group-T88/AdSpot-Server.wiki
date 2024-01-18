@@ -7,4 +7,4 @@
 - Matthew Sia, 300192570 
 
 ## Summary
-This repository will be used for the development of a AdSpot Marketplace capstone project by the project members.
+This repository will be used for the development of a AdSpot Marketplace capstone project by the project members for the capstone course SEG 4900/SEG 4911.
