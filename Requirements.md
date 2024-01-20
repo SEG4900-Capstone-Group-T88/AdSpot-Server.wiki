@@ -6,3 +6,4 @@
 - The system shall allow influencers to set prices for each of the services they provide
 
 # Non-Functional
+- The system shall return influencer query results in no more than 5 seconds
