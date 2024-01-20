@@ -5,5 +5,12 @@
 - The system shall allow advertisers to attach the necessary media files needed to fulfill their request
 - The system shall allow influencers to set prices for each of the services they provide
 
+- The system shall provide a messaging feature for seamless communication between influencers and advertisers
+- The system shall enable influencers to set up a profile that includes their portfolio, previous collaborations, and testimonials from satisfied advertisers.
+- The system shall offer multi-language support to cater to a global user base
+- The system shall provide a responsive design, ensuring full functionality and a seamless user experience across various devices, including desktops, tablets, and smartphones.
+
+
 # Non-Functional
 - The system shall return influencer query results in no more than 5 seconds
+- The system shall maintain an uptime of 99.9%, ensuring that the platform is reliable and accessible to users at all times.
