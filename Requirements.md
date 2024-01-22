@@ -20,9 +20,11 @@
 > > - Phone Number
 > > - Address
 > > - Bank Information
-> Influencer:
+
+>  Influencer:
 > > - Linked Social Media Accounts
-> Advertiser:
+
+>  Advertiser:
 > > - Advertiser Organization
 - The system shall allow influencers to review advertisements before committing to the advertiser and accepting payment.
 - The system shall allow advertisers to organize and manage advertising campaigns.
