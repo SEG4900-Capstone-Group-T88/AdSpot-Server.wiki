@@ -1,5 +1,4 @@
-# Use Cases
-## Use Case 1: User Registration
+# Use Case 1: User Registration
 Summary: System will create a new influencer account
 
 Actor: Influencer, Advertiser
@@ -24,7 +23,7 @@ Step 5: If the user is unable to find the verification email, they will have an 
 
 Step 5: If the user is unable to verify their email, the account will not be created
 
-## Use Case 2: User Login
+# Use Case 2: User Login
 Summary: A user account is authenticated and granted access to the system.
 
 Actors: Influencer, Advertiser
@@ -42,7 +41,7 @@ Alternate Sequence:
 
 Step 3: If the user credentials provided are invalid, the system form validation will display an error message
 
-## Use Case 3: Connecting Social Media Accounts
+# Use Case 3: Connecting Social Media Accounts
 Summary: A user link's their social media accounts to their AdSpot account
 
 Actor: Influencer, Advertiser
@@ -59,7 +58,7 @@ Alternate Sequence:
 
 Step 3: User does not grant permission for AdSpot to access information from the selected social media account and the account linking process exits with an error message
 
-## Use Case 4: Influencer Listing Creation
+# Use Case 4: Influencer Listing Creation
 Summary: An influencer user creates a listing to sell advertising space
 
 Actors: Influencer
@@ -73,7 +72,7 @@ Main Sequence:
 4. User selects "Create Listing" button
 5. System saves listing
 
-## Use Case 5: Advertiser Listing Creation
+# Use Case 5: Advertiser Listing Creation
 Summary: An advertiser user creates a listing to buy advertising space
 
 Actors: Advertiser
