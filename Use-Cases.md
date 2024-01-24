@@ -86,7 +86,7 @@ Main Sequence:
 4. User selects "Create Listing" button
 5. System saves listing
 
-## Use Case 6: Replying to a Listing
+# Use Case 6: Replying to a Listing
 Summary: Users browses listings and contact listing creator
 
 Actors: Advertisers, Influencers
