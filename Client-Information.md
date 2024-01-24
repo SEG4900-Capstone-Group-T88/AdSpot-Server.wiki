@@ -5,4 +5,4 @@ Verena Kantere
 vkantere@uottawa.ca
 
 # Client Affiliation
-Professor at the University of Ottawa with an interest in the project scope
+Professor at the University of Ottawa with an interest in the project scope.
