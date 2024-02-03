@@ -3,5 +3,4 @@
 
 
 # Anticipated Risks/Challenges
-- Realtime capabilities.
-    For example, an advertiser is currently looking at the prices for an influencer's services.
+- Realtime capabilities. For example, an advertiser is currently looking at the prices for an influencer's services. At the same time, that influencer changes the pricing for some of their services. Do we need to notify the advertiser of this? Or is it fine to leave it as is and the prices will get updated when the page is refreshed?
