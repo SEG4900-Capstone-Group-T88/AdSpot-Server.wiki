@@ -4,4 +4,4 @@
 
 # Anticipated Risks/Challenges
 - Realtime capabilities.
-For example, an advertiser is currently looking at the prices for an influencer's services.
+    For example, an advertiser is currently looking at the prices for an influencer's services.
