@@ -5,3 +5,4 @@
     - An influencer can accept or reject an advertiser's pitch
 
 # Second Term
+- Payment Processing
