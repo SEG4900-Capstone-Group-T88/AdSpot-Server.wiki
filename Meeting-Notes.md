@@ -30,4 +30,4 @@
     - Keep information that changes often separate from info that doesn’t changes often
     - Consider which information is going to be queried most often and in what groupings
     - Consider how much repetition you will have between multiple tables in the database
-    - Very important how we are aiming to use the database
+    - Very important to conisider how we are aiming to use the database
