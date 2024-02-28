@@ -1,3 +1,7 @@
+This page will track notes from our meetings with the client throughout the semester.
+
+The client meetings will aim to happen every other week and will provide a chance to update the client on project progress as well as pose any questions that we require input on.
+
 # January 31 Meeting
 ## Notes
 - Add option for more back and forth between creator and advertiser, ability for creator to give feedback and express opinions, communicate different ideas related to the advertisement request
@@ -30,4 +34,4 @@
     - Keep information that changes often separate from info that doesn’t changes often
     - Consider which information is going to be queried most often and in what groupings
     - Consider how much repetition you will have between multiple tables in the database
-    - Very important to conisider how we are aiming to use the database
+    - Very important to conisider how we are aiming to access/use the database
