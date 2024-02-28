@@ -1,0 +1,33 @@
+# January 31 Meeting
+## Notes
+- Add option for more back and forth between creator and advertiser, ability for creator to give feedback and express opinions, communicate different ideas related to the advertisement request
+- Add tracking for the purchase transaction
+
+# February 28 Meeting
+## Agenda
+- Provide update on progress so far
+    - Backend development (Matthew)
+        - Add user functionality with option for storing connected social media accounts
+        - Get user
+    - Exploration work into OAuth
+        - Google, Instagram, Facebook
+- Next steps
+    - Get UI functionalities established
+    - Explore deployment options
+    - Add test cases
+- Any questions
+
+## Notes
+- Posed a problem that we wanted input on (How to handle price changes problem)
+    - Discussed potential solutions that we had
+    - Prof. proposed another solution of using index on the users connected listings
+    - Prof. also proposed solution of breaking up listing table into separate information and price table
+        - Separate historic prices so that they can be accessed as necessary
+    - Maybe scrap the historical price analytics functionality for the moment
+        - Could still save some relevant information at a low cost to leave options open for the future 
+
+- Thoughts:
+    - Keep information that changes often separate from info that doesn’t changes often
+    - Consider which information is going to be queried most often and in what groupings
+    - Consider how much repetition you will have between multiple tables in the database
+    - Very important how we are aiming to use the database
