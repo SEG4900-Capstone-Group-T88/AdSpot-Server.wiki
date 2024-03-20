@@ -35,3 +35,19 @@ The client meetings will aim to happen every other week and will provide a chanc
     - Consider which information is going to be queried most often and in what groupings
     - Consider how much repetition you will have between multiple tables in the database
     - Very important to conisider how we are aiming to access/use the database
+
+# March 20 Meeting
+## Agenda
+- Demo the UI pages (Demian)
+- Outline next steps
+    - Bring documentation up to date
+    - Prep for class presentation
+    - Start process of connecting backend to frontend
+        - 3 Main goals over the next 2 weeks:
+            - Login from frontend and store active user
+            - Influencer add listing
+            - Advertiser order listing
+
+## Notes
+- Reviewed implemented frontend prototype
+- Got feedback on filtering functionality
