@@ -8,4 +8,5 @@
 - Database Schema. We expect data schema to change frequently in the beginning. Therefore, we should consider using an ORM and maybe database migrations.
 
 # Architecture
-![image](https://github.com/SEG4900-Capstone-Group-T88/AdSpot-Server/assets/71731492/e825f21b-fee1-45dc-8f82-a5373716b2c8)
+![image](https://github.com/SEG4900-Capstone-Group-T88/AdSpot-Server/assets/71731492/63a450eb-5055-4cf9-86df-379016c2f6ca)
+
