@@ -1,7 +1,7 @@
 # How each member contributed (a table works).
 |Member        |Contribution|
 |--------------|------------|
-|Matthew Sia   |System Architecture<br/>GraphQL Backend|
+|Matthew Sia   |System Architecture<br/>GraphQL Backend<br/>Frontend and Backend Integration|
 |Akarsh Gharge ||
 |Demian Oportus||
 
