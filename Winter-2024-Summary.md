@@ -8,6 +8,11 @@
 # Summary of issues you have had to consider and resolve
 
 # Estimated time spent by each team member. Create a table and put individual contributions and time spent.
+|Member        |Contribution|
+|--------------|------------|
+|Matthew Sia   |15 hours/week|
+|Akarsh Gharge ||
+|Demian Oportus||
 
 # A list of all documents produced in the Wiki (with links).
 
