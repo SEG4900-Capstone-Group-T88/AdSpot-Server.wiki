@@ -10,7 +10,7 @@
 # Estimated time spent by each team member. Create a table and put individual contributions and time spent.
 |Member        |Contribution|
 |--------------|------------|
-|Matthew Sia   |15 hours/week|
+|Matthew Sia   |15 hours / week|
 |Akarsh Gharge ||
 |Demian Oportus||
 
