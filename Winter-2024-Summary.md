@@ -1,8 +1,8 @@
 # How each member contributed (a table works).
-|Member|Contribution|
-|------|------------|
-|Matthew Sia||
-|Akarsh Gharge||
+|Member        |Contribution|
+|--------------|------------|
+|Matthew Sia   |- System Architecture|
+|Akarsh Gharge ||
 |Demian Oportus||
 
 # Summary of issues you have had to consider and resolve
