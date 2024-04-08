@@ -1,5 +1,8 @@
-# Landing Page
+# Landing Page (Pre-Launch)
 ![Screenshot 2024-03-27 at 4 24 25 PM](https://github.com/SEG4900-Capstone-Group-T88/AdSpot-Server/assets/90730285/baf2b391-c7f6-4e26-ad6f-c474bd427cb4)
+
+# Landing Page (Launched Application)
+
 
 # Login Page
 <img width="1440" alt="Screenshot 2024-03-27 at 4 24 59 PM" src="https://github.com/SEG4900-Capstone-Group-T88/AdSpot-Server/assets/90730285/d7a8c32a-8ba6-48cf-9f90-5794a5f35fd3">
@@ -19,8 +22,6 @@
 
 
 # Advertiser Pages
-
-## Advertiser Dashboard
 
 ## Browse & View Listings
 <img width="1440" alt="Screenshot 2024-03-27 at 4 25 45 PM" src="https://github.com/SEG4900-Capstone-Group-T88/AdSpot-Server/assets/90730285/885eb08b-7656-4e65-b965-0a9cf30a7ab6">
