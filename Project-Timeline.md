@@ -23,7 +23,7 @@
 - QA
     - Integration testing for entire application
 - New Functionalities
-    - Maybe messaging support between influencers and advertisers
+    - Messaging support between influencers and advertisers
     - Explore hosting options
     - Maybe host the application for alpha testing
 - Backlog Clearing
