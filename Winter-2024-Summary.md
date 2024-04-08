@@ -3,7 +3,7 @@
 |--------------|------------|
 |Matthew Sia   |System Architecture<br/>GraphQL Backend<br/>Continuous Integration<br/>Docker Compose<br/>Frontend and Backend Integration|
 |Akarsh Gharge ||
-|Demian Oportus||
+|Demian Oportus|Wireframe Creation & Architecture<br/>90% of the React Frontend<br/>TypeScript Integration|
 
 # Summary of issues you have had to consider and resolve
 
@@ -12,10 +12,12 @@
 |--------------|------------|
 |Matthew Sia   |15 hours / week|
 |Akarsh Gharge ||
-|Demian Oportus||
+|Demian Oportus|15 hours / week|
 
 # A list of all documents produced in the Wiki (with links).
 
 # Have you achieved what you planned for the first semester?
 
 # What is your plan for the second semester (one paragraph). 
+
+Our plan for the second semester is going to be to 
