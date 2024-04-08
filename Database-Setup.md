@@ -58,11 +58,13 @@ Italicized
 
 ### Foreign Keys
 **Connections**
+
 Connections.UserId to Users.UserId
 
 Connections.PlatformId to Platforms.PlatformId
 
 **Orders**
+
 Orders.OrderStatusId to OrderStatuses.OrderStatusId
 
 Orders.ListingId to Listings.ListingId
@@ -70,9 +72,11 @@ Orders.ListingId to Listings.ListingId
 Orders.UserId to Users.UserId
 
 **ListingTypes**
+
 ListingTypes.PlatformId to Platforms.PlatformId
 
 **Listings**
+
 Listings.PlatformId to Platforms.PlatformId
 
 Listings.ListingTypeId to ListingTypes.ListingTypeId
