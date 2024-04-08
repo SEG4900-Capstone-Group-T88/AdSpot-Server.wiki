@@ -3,72 +3,38 @@ Summary: A user account is authenticated and granted access to the system.
 
 Actors: Influencer, Advertiser
 
-Precondition: There is not a user already logged in to the system, user is on the landing page.
+Precondition: There is not a user already logged in to the system, user is on the log in page.
 
 Main Sequence:
 
-1. User clicks the "Log In" button
-2. User inputs their credentials to the login form
-3. User is authenticated and given access to the system
-4. User is directed to their account dashboard
+1. User inputs their credentials to the login form
+2. User is authenticated and given access to the system
+3. User is directed to their account dashboard
 
-Alternate Sequence:
+Alternate Sequences:
 
 Step 3: If the user credentials provided are invalid, the system form validation will display an error message
 
-# Use Case 2: Influencer Registration
-Summary: System will create a new influencer account
+# Use Case 2: User Registration
+Summary: A new user account is created and granted access to the system.
 
-Actor: Influencer
+Actors: Influencer, Advertiser
 
-Precondition: There is not a user already logged in to the system, user is on the landing page.
-
-Main Sequence:
-
-1. User clicks "Sign up!" button
-2. User selects that they are a "Creator"
-2. User provides contact information through a form
-3. User agrees to the terms and conditions
-4. System sends an email verification email
-5. After confirming their email, the user is sent to their user profile
-
-Alternate Sequence:
-
-Step 3: If the user email entered is already connected to an account, the system's form validation will display an error message
-
-Step 4: If the user does not agree to the terms and conditions, the system's form validation will display an error message
-
-Step 5: If the user is unable to find the verification email, they will have an option to resend the email
-
-Step 5: If the user is unable to verify their email, the account will not be created
-
-# Use Case 3: Advertiser Registration
-Summary: System will create a new advertiser account
-
-Actor: Advertiser
-
-Precondition: There is not a user already logged in to the system, user is on the landing page.
+Precondition: There is not a user already logged in to the system, user is on the registration page.
 
 Main Sequence:
 
-1. User clicks "Sign up!" button
-2. User selects that they are an "Advertiser"
-2. User provides contact information through a form
-3. User agrees to the terms and conditions
-4. System sends an email verification email
-5. After confirming their email, the user is sent to their user profile
+1. User inputs their credentials to the registration form
+2. User is created and given access to the system
+3. User is directed to their account dashboard
 
-Alternate Sequence:
+Alternate Sequences:
 
-Step 3: If the user email entered is already connected to an account, the system's form validation will display an error message
+Step 3: If the user information provided contains an email that is already registered, the system form validation will display an error message
 
-Step 4: If the user does not agree to the terms and conditions, the system's form validation will display an error message
+Step 3: If the user information provided contains an invalid password, the system form validation will display an error message
 
-Step 5: If the user is unable to find the verification email, they will have an option to resend the email
-
-Step 5: If the user is unable to verify their email, the account will not be created
-
-# Use Case 4: Connecting Social Media Accounts
+# Use Case 3: Connecting Social Media Accounts
 Summary: A user link's their social media accounts to their AdSpot account
 
 Actor: Influencer, Advertiser
@@ -85,16 +51,16 @@ Alternate Sequence:
 
 Step 3: User does not grant permission for AdSpot to access information from the selected social media account and the account linking process exits with an error message
 
-# Use Case 5: Influencer Listing Creation
+# Use Case 4: Influencer Listing Creation
 Summary: An influencer user creates a listing to sell advertising space
 
 Actors: Influencer
 
-Precondition: User is authenticated and on their user dashboard page.
+Precondition: User is authenticated and on their user dashboard page, and has a social media account connected.
 
 Main Sequence:
 1. User clicks the "Create Listing" button
-2. User selects the "I want to sell space" toggle button
+2. User selects the type 
 3. User inputs listing information through a form. Information like Account, timeframe, advertisement type (post, live, tweet, etc), and price
 4. User selects "Create Listing" button
 5. System saves listing
