@@ -53,26 +53,26 @@
 );
 
 ## Primary and Foreign Keys
-**Primary Keys:** Italicized
+### Primary Keys
+Italicized
 
-**Foreign Keys:**
-
-### Connections
+### Foreign Keys
+**Connections**
 Connections.UserId to Users.UserId
 
 Connections.PlatformId to Platforms.PlatformId
 
-### Orders
+**Orders**
 Orders.OrderStatusId to OrderStatuses.OrderStatusId
 
 Orders.ListingId to Listings.ListingId
 
 Orders.UserId to Users.UserId
 
-### ListingTypes
+**ListingTypes**
 ListingTypes.PlatformId to Platforms.PlatformId
 
-### Listings
+**Listings**
 Listings.PlatformId to Platforms.PlatformId
 
 Listings.ListingTypeId to ListingTypes.ListingTypeId
