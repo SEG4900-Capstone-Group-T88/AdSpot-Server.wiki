@@ -3,7 +3,7 @@
 |--------------|------------|
 |Matthew Sia   |System Architecture<br/>GraphQL Backend<br/>Continuous Integration<br/>Docker Compose<br/>Frontend and Backend Integration|
 |Akarsh Gharge ||
-|Demian Oportus|Wireframe Creation & Architecture<br/>90% of the React Frontend<br/>TypeScript Integration|
+|Demian Oportus|90% of the React Frontend<br/>Figma Wireframe Creation & Architecture<br/>TypeScript Integration|
 
 # Summary of issues you have had to consider and resolve
 
