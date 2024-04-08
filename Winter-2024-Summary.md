@@ -18,6 +18,12 @@
 
 # Have you achieved what you planned for the first semester?
 
+|Member        |Contribution|
+|--------------|------------|
+|Matthew Sia   ||
+|Akarsh Gharge ||
+|Demian Oportus|Yes. I planned to: <br/>Finish the frontend, <br/>Learn TypeScript<br/>Finish the Wireframes.<br/>and it is mostly completed|
+
 # What is your plan for the second semester (one paragraph). 
 
 Our plan for the second semester is going to be to finish the backend and front-end integration, and deploy the web application so that people can start buying and selling their services through our app.
