@@ -22,7 +22,7 @@
 |--------------|------------|
 |Matthew Sia   ||
 |Akarsh Gharge ||
-|Demian Oportus|Yes. I planned to:<ul> <br/><li>Finish the frontend, <br/><li>Learn TypeScript<br/><li>Finish the Wireframes.<br/><ul/>and it is mostly completed|
+|Demian Oportus|Yes. I planned to:<ul> <br/><li>Finish the frontend, <br/><li>Learn TypeScript<br/><li>Finish the Wireframes.<ul/><br/>and it is mostly completed|
 
 # What is your plan for the second semester (one paragraph). 
 
