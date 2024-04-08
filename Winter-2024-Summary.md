@@ -7,7 +7,7 @@
 
 # Issues Encountered
 
-# Estimated time spent by each team member. Create a table and put individual contributions and time spent.
+# Time Contributions
 |Member        |Contribution|
 |--------------|------------|
 |Matthew Sia   |15 hours / week|
@@ -22,6 +22,8 @@ Yes. Our goals for this first semester was to have a complete application and cr
 
 For more information on our goals for this term and the next term, please see the [Project Timeline Page](https://github.com/SEG4900-Capstone-Group-T88/AdSpot-Server/wiki/Project-Timeline).
 
-# What is your plan for the second semester (one paragraph). 
+# Second Semester Plans
 
-Our plan for the second semester is going to be to finish the backend and front-end integration, and deploy the web application so that people can start buying and selling their services through our app.
+Our plan for the second semester is going to be to set up some new functionalities, set up a test suite for the frontend and backend functionalities, and explore our hosting options for an alpha launch. The new functionalities we want to set are analytics for users to view information like total sales, total purchases, and engagement metrics on the advertisements. Additionally, we will continue to work on fixing bugs that we discover and generally clearing issues in our backlog like adding error handling to frontend forms.
+
+For more information on our goals for the next term, please see the [Project Timeline Page](https://github.com/SEG4900-Capstone-Group-T88/AdSpot-Server/wiki/Project-Timeline).
