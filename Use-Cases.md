@@ -56,13 +56,13 @@ Summary: An influencer user creates a listing to sell advertising space
 
 Actors: Influencer
 
-Precondition: User is authenticated and on their user dashboard page, and has a social media account connected.
+Precondition: User is authenticated and on their user dashboard page, and has at least 1 social media account connected.
 
 Main Sequence:
 1. User clicks the "Create Listing" button
-2. User selects the type 
-3. User inputs listing information through a form. Information like Account, timeframe, advertisement type (post, live, tweet, etc), and price
-4. User selects "Create Listing" button
+2. User selects the type of listing they want to create
+3. User inputs the price for the specific type of listing they want to create
+4. User clicks "Create Listing" button
 5. System saves listing
 
 # Use Case 6: Replying to a Listing
@@ -73,7 +73,27 @@ Actors: Advertisers
 Precondition: User is authenticated and on the browse listings page.
 
 Main Sequence:
-1. User browses through both available listings
-2. User can filter listings shows based on various categories: Timeframe, Product Industry, Advertisement Type, Price, etc.
+1. User browses through available listings
+2. User can filter listings shows based on various categories: Platform, Target Demographic, Advertisement Type, Price, etc.
 3. User selects listing that interests them
-4. User messages listing creator through messaging service.
+4. User initiates request to Influencer through messaging service
+
+# Use Case 7: Tracking Past Sales and Engagement
+Summary: Users who have sold listings can view information relating to the sales
+
+Actors: Any user who has sold a listing
+
+Precondition: User is authenticated and on their user dashboard page
+
+Main Sequence:
+1. User navigates to the Analytics section of their dashboard
+
+# Use Case 8: Tracking Past Purchases and Engagement
+Summary: Users who have purchased listings can view information relating to the advertisements
+
+Actors: Any user who has purchased a listing
+
+Precondition: User is authenticated and on their user dashboard page
+
+Main Sequence:
+1. User navigates to the Analytics section of their dashboard
