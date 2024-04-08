@@ -15,9 +15,11 @@
 # Second Term
 - Frontend
     - WCAG 2.0 AA compliance
-    - Browser capture testing 
+    - Browser capture testing
+    - Set up an Analytics section to track past purchases and sales
 - Backend API
     - Unit Tests
+    - Set up backend functionality to support Analytics functionality
 - QA
     - Integration testing for entire application
 - New Functionalities
