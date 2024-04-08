@@ -1,16 +1,31 @@
 # First Term
-- Backend API
-    - Hosted
-    - Unit Tests
-    - Automated CI/CD
 - Frontend Client
-    - Hosted
-    - WCAG 2.0 AA compliance
+    - User registration and authentication functionality
+    - Functionality to connect a Social Media Account to an AdSpot account
+    - Support for the core functionalities
+        - An influencer can offer services and set prices for each of them
+        - An advertiser can browse and query influencers and contact them with a pitch
+        - An influencer can accept or reject an advertiser's pitch
+    - Attractive and intuitive design
     - Automated CI/CD
-- Core Functionalities
-    - An influencer can offer services and set prices for each of them
-    - An advertiser can browse and query influencers and contact them with a pitch
-    - An influencer can accept or reject an advertiser's pitch
+- Backend API
+    - Functional for all requests needed by the first frontend iteration
+    - Automated CI/CD
 
 # Second Term
-- Payment Processing
+- Frontend
+    - WCAG 2.0 AA compliance
+    - Browser capture testing 
+- Backend API
+    - Unit Tests
+- QA
+    - Integration testing for entire application
+- New Functionalities
+    - Payment Processing
+    - Maybe messaging support between influencers and advertisers
+    - Explore hosting options
+    - Maybe host the application for alpha testing
+- Backlog Clearing
+    - Fix any element spacing issues on the front end
+    - Add error handling to all frontend forms
+    - Address issues being tracked in GitHub issues
