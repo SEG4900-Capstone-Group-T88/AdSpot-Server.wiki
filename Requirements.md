@@ -13,19 +13,7 @@
 - The system shall maintain a history of services purchased by advertisers.
 - The system shall provide advertisers with reports on the engagement of the purchased advertisement.
 - The system shall allow users to create accounts.
-- The system shall persist relevant user information:
->  All:
-> > - Name
-> > - Email
-> > - Phone Number
-> > - Address
-> > - Bank Information
-
->  Influencer:
-> > - Linked Social Media Accounts
-
->  Advertiser:
-> > - Advertiser Organization
+- The system shall persist relevant user information.
 - The system shall allow influencers to review advertisements before committing to the advertiser and accepting payment.
 - The system shall allow advertisers to organize and manage advertising campaigns.
 
