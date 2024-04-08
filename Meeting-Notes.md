@@ -7,6 +7,10 @@ The client meetings will aim to happen every other week and will provide a chanc
 - Add option for more back and forth between creator and advertiser, ability for creator to give feedback and express opinions, communicate different ideas related to the advertisement request
 - Add tracking for the purchase transaction
 
+# February 3 Meeting (First TA Meeting)
+## Notes 
+- Reviewed progress up on backend and database setup until now and future implementation plans of starting UI design and implementation
+
 # February 28 Meeting
 ## Agenda
 - Provide update on progress so far
@@ -35,6 +39,11 @@ The client meetings will aim to happen every other week and will provide a chanc
     - Consider which information is going to be queried most often and in what groupings
     - Consider how much repetition you will have between multiple tables in the database
     - Very important to conisider how we are aiming to access/use the database
+
+# March 2 Meeting (Second TA Meeting)
+## Notes
+- Reviewed current progress of implementing the frontend
+- Indicated that we are not having any progress issues so far
 
 # March 20 Meeting
 ## Agenda
