@@ -23,7 +23,6 @@
 - QA
     - Integration testing for entire application
 - New Functionalities
-    - Payment Processing
     - Maybe messaging support between influencers and advertisers
     - Explore hosting options
     - Maybe host the application for alpha testing
