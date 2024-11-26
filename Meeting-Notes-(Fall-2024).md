@@ -26,5 +26,5 @@ The client meetings will aim to happen every other week and will provide a chanc
 * Identified new task for Akarsh to work on - Adding Flairs
 * Discussed and reviewed continued QA suite improvements
 
-# November 26 Meeting
+# November 22 Meeting
 * Planned final presentation
