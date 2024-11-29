@@ -6,7 +6,7 @@
 |Demian Oportus|||
 
 # Work Completed To Date
-We completed all of our target work and were able to finish the product with a MVP of our AdSpot application.
+We were able to finish the project with an MVP of our AdSpot application which was our target for this project. We were also able to implement a comprehensive QA test suite for the frontend and backend this semester.
 
 # Documents Produced
 There are no external links outside of the documentation produced in the wiki. All documentation can be found by browsing the wiki.
