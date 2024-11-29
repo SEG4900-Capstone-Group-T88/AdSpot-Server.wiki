@@ -1,7 +1,7 @@
 # Member Contributions
 |Member        |Contribution|Estimated Time|
 |--------------|------------|--------------|
-|Matthew Sia   |<ul><li>Realtime communication between frontend & backend (GraphQL Subscriptions)</li><li>Various bug fixes</li></ul>|Over the summer + 10 hours / week|
+|Matthew Sia   |<ul><li>Frontend & Backend Integration</li><li>Realtime communication between frontend & backend (GraphQL Subscriptions)</li><li>Various bug fixes</li></ul>|Over the summer + 10 hours / week|
 |Akarsh Gharge |Tracked Meeting Notes|10 hours / week|
 |Demian Oportus|||
 
