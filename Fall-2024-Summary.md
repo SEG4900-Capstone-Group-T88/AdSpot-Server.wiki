@@ -10,13 +10,6 @@
 # Issues Encountered
 
 
-# Time Contributions
-|Member        |Contribution|
-|--------------|------------|
-|Matthew Sia   |15 hours / week|
-|Akarsh Gharge |15 hours / week|
-|Demian Oportus|15 hours / week|
-
 # Documents Produced
 There are no external links outside of the documentation produced in the wiki. All documentation can be found by browsing the wiki.
 
