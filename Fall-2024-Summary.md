@@ -6,9 +6,7 @@
 |Demian Oportus|||
 
 # Work Completed To Date
-
-# Issues Encountered
-
+We completed all of our target work and were able to finish the product with a MVP of our AdSpot application.
 
 # Documents Produced
 There are no external links outside of the documentation produced in the wiki. All documentation can be found by browsing the wiki.
