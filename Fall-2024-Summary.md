@@ -5,6 +5,8 @@
 |Akarsh Gharge |Tracked Meeting Notes|
 |Demian Oportus||
 
+# Work Completed To Date
+
 # Issues Encountered
 
 
