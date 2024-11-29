@@ -2,7 +2,7 @@
 |Member        |Contribution|
 |--------------|------------|
 |Matthew Sia   |System Architecture<br/>GraphQL Backend<br/>Continuous Integration<br/>Docker Compose<br/>Frontend and Backend Integration|
-|Akarsh Gharge |Implemented Backend Test Case Suite<br/><br/>Tracked Meeting Notes|
+|Akarsh Gharge |Implemented Backend Test Case Suite<br/>Added User Flair functionality<br/>Various bug fixes<br/>Tracked Meeting Notes|
 |Demian Oportus|90% of the React Frontend<br/>Figma Wireframe Creation & Architecture<br/>TypeScript Integration|
 
 # Issues Encountered
