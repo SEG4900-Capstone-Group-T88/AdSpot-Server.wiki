@@ -2,7 +2,7 @@
 |Member        |Contribution|
 |--------------|------------|
 |Matthew Sia   |System Architecture<br/>GraphQL Backend<br/>Continuous Integration<br/>Docker Compose<br/>Frontend and Backend Integration|
-|Akarsh Gharge |Created User Stories, Use Cases, Domains, Database Setup, and Requirements Documentation<br/>Investigative work into third party authentication<br/>Investigative work into hosting and application deployment<br/>User Login and Registration Functionality<br/>Connect Socials Functionality<br/>Create Listings Modal<br/>Tracked Meeting Notes|
+|Akarsh Gharge |Implemented Backend Test Case Suite<br/><br/>Tracked Meeting Notes|
 |Demian Oportus|90% of the React Frontend<br/>Figma Wireframe Creation & Architecture<br/>TypeScript Integration|
 
 # Issues Encountered
