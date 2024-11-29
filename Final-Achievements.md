@@ -1,0 +1,1 @@
+We were able to complete the MVP of our AdSpot web application as we had hoped.
