@@ -1,7 +1,7 @@
 # Member Contributions
 |Member        |Contribution|Estimated Time|
 |--------------|------------|--------------|
-|Matthew Sia   |<ul><li>Frontend & Backend Integration</li><li>Realtime communication (GraphQL Subscriptions)</li><li>Various bug fixes</li></ul>|Over the summer<br/>&<br/>10 hours / week|
+|Matthew Sia   |<ul><li>Backend Unit Testing</li><li>Frontend & Backend Integration</li><li>Realtime communication (GraphQL Subscriptions)</li><li>Various bug fixes</li></ul>|Over the summer<br/>&<br/>10 hours / week|
 |Akarsh Gharge |Implemented Backend Test Case Suite<br/>Added User Flair functionality<br/>Various bug fixes<br/>Tracked Meeting Notes|10 hours / week|
 |Demian Oportus|||
 
